@@ -1,4 +1,4 @@
-Portfolio Descriptions
+Descriptions for academic and personal projects completed between 2013 - present.
 ***
 **Academic:**
 
@@ -18,7 +18,6 @@ _Linux Machines and Windows Active Directory_
 * Description: Systems Administration using Linux distribution, Red Hat and Ubuntu, virtual machines (VM).  VMs were added to Windows domain using Samba, Winbind, Kerberos, and Likewise-Open. Linux machines were recognized by Windows Active Directory.
 
 **Applications:**
-***
 
 **Desktop:**
 
@@ -50,7 +49,6 @@ Pet Site
 * Description: perform CRUD uses Firebase
 
 **Challenges:**
-***
 
 Coder Byte
 * Type: N/A
@@ -58,7 +56,6 @@ Coder Byte
 * Description: Web application challenges that help individuals practice their programming skills
 
 **Games:**
-***
 
 Znation
 * Type: Text-based
