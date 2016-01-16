@@ -19,7 +19,7 @@ _Linux Machines and Windows Active Directory_
 
 **Applications:**
 
-**Desktop:**
+_**Desktop:**_
 
 _Book Wheel_
 * Type: Desktop Application
@@ -27,26 +27,26 @@ _Book Wheel_
 * Description: List of books is added, one is randomly selected
 
 Earning Calculator
-* Type:
-* Language(s)/Framework(s): 
-* Description:
+* Type: Desktop Application
+* Language(s)/Framework(s): Visual Basic
+* Description: Calculates minimum per hour rate to achieve earning goal
 
 Simple Budget Calculator
-* Type:
-* Language(s)/Framework(s): 
-* Description:
+* Type: Desktop Application
+* Language(s)/Framework(s): Visual Basic
+* Description: Calculates budget
 
 Simple Browser
-* Type:
-* Language(s)/Framework(s): 
-* Description:
+* Type: Desktop Application
+* Language(s)/Framework(s): Visual Basic
+* Description: Functional web browser
 
-**Web:**
+_**Web:**_
 
 Pet Site
 * Type: Web Application
 * Language(s)/Framework(s): HTML, JavaScript, Bootstrap
-* Description: perform CRUD uses Firebase
+* Description: Interface to add pet information (name, species, picture) into Firebase, JSON database. CRUD (create, read, update, delete) functionality.
 
 **Challenges:**
 
