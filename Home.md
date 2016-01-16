@@ -1,6 +1,7 @@
-Welcome to the Portfolio wiki!
+Portfolio Description:
 
 **Academic:**
+***
 
 _College Apartment Rental_
 
@@ -15,26 +16,46 @@ Type: Database
 Language(s): SQL
 Description: Designed and implemented a sample database for a library 
 
-Linux Machines and Windows Active Directory
+_Linux Machines and Windows Active Directory_
 
-Type:
-Language:
-Description:
+Type: Systems Administration
+Language(s): N/A
+Description: Systems Administration using Linux distribution, Red Hat and Ubuntu, virtual machines (VM).  VMs were added to Windows domain using Samba, Winbind, Kerberos, and Likewise-Open. Linux machines were recognized by Windows Active Directory.
 
 **Applications:**
+***
 
-	Desktop:
-		Book Wheel:
+**Desktop:**
 
-		Earning Calculator
-		Simple Budget Calculator
-		Simple Browser
-	Web:
-		Pet Site
-			CRUD using Firebase
-			(Name, Species, Picture URL)
+_Book Wheel_
+Type: Desktop Application
+Language(s): Visual Basic
+Description: List of books is added, one is randomly selected
+
+Earning Calculator
+Type:
+Language(s): 
+Description:
+
+Simple Budget Calculator
+Type:
+Language(s): 
+Description:
+
+Simple Browser
+Type:
+Language(s): 
+Description:
+
+**Web:**
+
+Pet Site
+Type: Web Application
+Language(s): HTML, 
+Description: perform CRUD uses Firebase
 
 **Challenges:**
+***
 
 Coder Byte
 Type: N/A
@@ -42,6 +63,7 @@ Language: Python
 Description: Web application challenges that help individuals practice their programming skills
 
 **Games:**
+***
 
 Znation
 Type: Text-based
