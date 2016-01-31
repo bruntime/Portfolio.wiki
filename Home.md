@@ -59,9 +59,9 @@ Znation
 _College Apartment Rental_
 * Type: Web Application
 * Language(s)/Framework(s): jQuery, HTML, CSS
-* Description: Apartment finder similar to www.rent.com, 
+* Description: Apartment finder similar to www.rent.com 
 * Team: 10-person
-* Responsibilities: Developed use cases, created website mockup, and landing pages. Created QA testing checklist.
+* Responsibilities: Developed use cases, created website mockup, database design and diagram, and landing pages. Created QA testing checklist and tested websites for functionality and usability. Used jQuery for FAQ page to toggle questions/answers and set up username/password forms for residents and managers. 
 
 _Library Lending Database_
 * Type: Database
