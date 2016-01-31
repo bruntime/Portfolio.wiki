@@ -1,4 +1,4 @@
-Descriptions for academic and personal projects completed between 2013 - present.
+Descriptions for academic and personal projects completed between 2013 - present. (https://github.com/bruntime/Portfolio)
 ***
 # Personal
 
