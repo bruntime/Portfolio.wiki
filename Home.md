@@ -1,6 +1,6 @@
 Descriptions for academic and personal projects completed between 2013 - present.
 ***
-Personal
+# Personal
 
 _**Web:**_
 
@@ -46,7 +46,7 @@ Znation
 * Language(s)/Framework(s): Python
 * Description: Text-based game based on the television show Znation
 
-**Academic:**
+# Academic:
 
 _College Apartment Rental_
 * Type: Web Application
