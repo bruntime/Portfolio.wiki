@@ -4,10 +4,10 @@ Descriptions for academic and personal projects completed between 2013 - present
 
 _**Web:**_
 
-Pet Site
+Pet Records Site
 * Type: Web Application
-* Language(s)/Framework(s): HTML, JavaScript, Bootstrap
-* Description: Interface to add pet information (name, species, picture) into Firebase, JSON database. CRUD (create, read, update, delete) functionality.
+* Language(s)/Framework(s): HTML, CSS, JavaScript, Bootstrap
+* Description: Web application to add pet information (name, species, picture) into Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap carousel and design elements implemented. "Mostly fluid" responsive web design applied.
 * Team: N/A
 
 **Applications:**
