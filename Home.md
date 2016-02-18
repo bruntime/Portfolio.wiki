@@ -7,7 +7,7 @@ _**Web:**_
 Pet Records Site
 * Type: Web Application
 * Language(s)/Framework(s): HTML, CSS, JavaScript, Bootstrap
-* Description: Web application to add pet information (name, species, picture) into Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap carousel and design elements implemented. "Mostly fluid" responsive web design applied.
+* Description: Web application to add pet information (name, species, picture) into Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap carousel, modal (for updating and deleting records), and design elements implemented. "Mostly fluid" responsive web design applied.
 * Team: N/A
 
 **Applications:**
