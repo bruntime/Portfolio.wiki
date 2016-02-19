@@ -66,7 +66,7 @@ _College Apartment Rental_
 _Library Lending Database_
 * Type: Database
 * Language(s)/Framework(s): SQL
-* Description: Designed and implemented a sample database for a library
+* Description: Designed and implemented a sample database for a library (https://youtu.be/HFA7naPXytk)
 * Team: N/A 
 
 _Linux Machines and Windows Active Directory_
