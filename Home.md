@@ -29,7 +29,7 @@ Earning Calculator
 Simple Budget Calculator
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
-* Description: Calculates budget
+* Description: Calculates budget. If within budget, application color is green. If over budget, application turns red and outputs an alert.
 * Team: N/A
 
 Simple Browser
