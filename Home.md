@@ -14,7 +14,7 @@ Pet Records Site (2016)
 
 _**Desktop:**_
 
-_Book Wheel_(2015)
+Book Wheel (2015)
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
 * Description: List of books is added, one is randomly selected
@@ -56,20 +56,20 @@ Znation (2015)
 
 # Academic:
 
-_College Apartment Rental_(2015)
+College Apartment Rental (2015)
 * Type: Web Application
 * Language(s)/Framework(s): jQuery, HTML, CSS
 * Description: Apartment finder similar to www.rent.com 
 * Team: 10-person
 * Responsibilities: Developed use cases, created website mockup, database design and diagram, and landing pages. Created QA testing checklist and tested websites for functionality and usability. Used jQuery for FAQ page to toggle questions/answers and set up username/password forms for residents and managers. 
 
-_Library Lending Database_(2014)
+Library Lending Database (2014)
 * Type: Database
 * Language(s)/Framework(s): SQL
 * Description: Designed and implemented a sample database for a library (https://youtu.be/HFA7naPXytk)
 * Team: N/A 
 
-_Linux Machines and Windows Active Directory_(2013)
+Linux Machines and Windows Active Directory (2013)
 * Type: Systems Administration
 * Language(s)/Framework(s): N/A
 * Description: Systems Administration using Linux distribution, Red Hat and Ubuntu, virtual machines (VM).  VMs were added to Windows domain using Samba, Winbind, Kerberos, and Likewise-Open. Linux machines were recognized by Windows Active Directory.
