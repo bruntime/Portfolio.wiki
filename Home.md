@@ -4,7 +4,7 @@ Descriptions for academic and personal projects completed from 2013 - present. (
 
 _**Web:**_
 
-Pet Records Site
+Pet Records Site (2016)
 * Type: Web Application
 * Language(s)/Framework(s): HTML, CSS, JavaScript, Bootstrap, Firebase
 * Description: Web application created to add pet information (name, species, picture) using AJAX calls to Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap elements including carousel, modal (for updating and deleting records), and buttons. "Mostly fluid" responsive web design applied.
@@ -14,25 +14,25 @@ Pet Records Site
 
 _**Desktop:**_
 
-_Book Wheel_
+_Book Wheel_(2015)
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
 * Description: List of books is added, one is randomly selected
 * Team: N/A
 
-Earning Calculator
+Earning Calculator (2015)
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
 * Description: Calculates minimum per hour rate to achieve earning goal
 * Team: N/A
 
-Simple Budget Calculator
+Simple Budget Calculator (2015)
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
 * Description: Calculates budget. If within budget, application color is green. If over budget, application turns red and outputs an alert.
 * Team: N/A
 
-Simple Browser
+Simple Browser (2015)
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
 * Description: Functional web browser
@@ -40,7 +40,7 @@ Simple Browser
 
 **Challenges:**
 
-Coder Byte
+Coder Byte (2015)
 * Type: N/A
 * Language(s)/Framework(s): Python
 * Description: Web application challenges that help individuals practice their programming skills
@@ -48,7 +48,7 @@ Coder Byte
 
 **Games:**
 
-Znation
+Znation (2015)
 * Type: Text-based
 * Language(s)/Framework(s): Python
 * Description: Text-based game based on the television show Znation
@@ -56,20 +56,20 @@ Znation
 
 # Academic:
 
-_College Apartment Rental_
+_College Apartment Rental_(2015)
 * Type: Web Application
 * Language(s)/Framework(s): jQuery, HTML, CSS
 * Description: Apartment finder similar to www.rent.com 
 * Team: 10-person
 * Responsibilities: Developed use cases, created website mockup, database design and diagram, and landing pages. Created QA testing checklist and tested websites for functionality and usability. Used jQuery for FAQ page to toggle questions/answers and set up username/password forms for residents and managers. 
 
-_Library Lending Database_
+_Library Lending Database_(2014)
 * Type: Database
 * Language(s)/Framework(s): SQL
 * Description: Designed and implemented a sample database for a library (https://youtu.be/HFA7naPXytk)
 * Team: N/A 
 
-_Linux Machines and Windows Active Directory_
+_Linux Machines and Windows Active Directory_(2013)
 * Type: Systems Administration
 * Language(s)/Framework(s): N/A
 * Description: Systems Administration using Linux distribution, Red Hat and Ubuntu, virtual machines (VM).  VMs were added to Windows domain using Samba, Winbind, Kerberos, and Likewise-Open. Linux machines were recognized by Windows Active Directory.
