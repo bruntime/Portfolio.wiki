@@ -13,6 +13,8 @@ Coder Byte: http://www.coderbyte.com/profile/bruntime
 * Language(s)/Framework(s): Python
 * Description: Completed over 20+ exercises
 
+![CoderByte](http://bruntime.blogspot.com/2015/12/year-end-overview-accomplishments-of.html)
+
 _**Web:**_
 
 Pet Records Site (2016)
