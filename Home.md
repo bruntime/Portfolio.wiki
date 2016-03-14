@@ -8,6 +8,8 @@ Descriptions for academic and personal projects completed from 2013 - present.
 
 Blog:  http://bruntime.blogspot.com
 
+![Coder Byte Challenges](https://2.bp.blogspot.com/-8pHU1oNmGiA/VuZWsHoaE1I/AAAAAAAAALY/xwo-dTW-nx8yq4UJSpgQsMgZ0sCvFhikA/s320/2016-03-14%2B02_12_11-Coderbyte.png)
+
 Coder Byte: http://www.coderbyte.com/profile/bruntime
 * Type: Coding Challenges
 * Language(s)/Framework(s): Python
@@ -15,13 +17,13 @@ Coder Byte: http://www.coderbyte.com/profile/bruntime
 
 _**Web:**_
 
+![Pet Records Homepage](https://1.bp.blogspot.com/-OZ4zxF33NVs/Vs-dt7sLa6I/AAAAAAAAAIA/TwWDV9VI66k/s1600/2016-02-25%2B19_25_08-Pet%2BDatabase.png)
+
 Pet Records Site (2016)
 * Type: Web Application
 * Language(s)/Framework(s): HTML, CSS, JavaScript, Bootstrap, Firebase
 * Description: Web application created to add pet information (name, species, picture) using AJAX calls to Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap elements including carousel, modal (for updating and deleting records), and buttons. "Mostly fluid" responsive web design applied. (more details can be found at: http://bruntime.blogspot.com/2016/02/some-pet-records-code-explained.html)
 * Team: N/A
-
-![Pet Records Homepage](https://1.bp.blogspot.com/-OZ4zxF33NVs/Vs-dt7sLa6I/AAAAAAAAAIA/TwWDV9VI66k/s1600/2016-02-25%2B19_25_08-Pet%2BDatabase.png)
 
 **Applications:**
 
@@ -33,6 +35,8 @@ Book Wheel v 1.0 (2015)
 * Description: User can add a list of books and one is randomly selected.
 * Team: N/A
 
+![Budget Calculator - Green](https://1.bp.blogspot.com/-4jOBPSC7Rfo/VuUPPrvH8zI/AAAAAAAAALE/fbf4Bo5k1WoAkEaulVsEskPmAN855HWgg/s320/2%2BOn%2BBudget.png)
+
 Simple Budget Calculator (2015)
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
@@ -43,14 +47,6 @@ Simple Browser (2015)
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
 * Description: Functional web browser
-* Team: N/A
-
-**Challenges:**
-
-Coder Byte (2015)
-* Type: N/A
-* Language(s)/Framework(s): Python
-* Description: Web application challenges that help individuals practice their programming skills
 * Team: N/A
 
 **Games:**
