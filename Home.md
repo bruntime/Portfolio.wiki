@@ -1,10 +1,12 @@
 Descriptions for academic and personal projects completed from 2013 - present. 
 * (Projects located at https://github.com/bruntime/Portfolio)
-* **Top Skills:** C#, Python, JavaScript
+* **Top Skills:** Python, JavaScript, C#
 
 
 ***
 # Personal
+
+Blog:  http://bruntime.blogspot.com
 
 Coder Byte: http://www.coderbyte.com/profile/bruntime
 * Type: Coding Challenges
