@@ -18,7 +18,7 @@ _**Web:**_
 Pet Records Site (2016)
 * Type: Web Application
 * Language(s)/Framework(s): HTML, CSS, JavaScript, Bootstrap, Firebase
-* Description: Web application created to add pet information (name, species, picture) using AJAX calls to Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap elements including carousel, modal (for updating and deleting records), and buttons. "Mostly fluid" responsive web design applied.
+* Description: Web application created to add pet information (name, species, picture) using AJAX calls to Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap elements including carousel, modal (for updating and deleting records), and buttons. "Mostly fluid" responsive web design applied. (more details can be found at: http://bruntime.blogspot.com/2016/02/some-pet-records-code-explained.html)
 * Team: N/A
 
 **Applications:**
