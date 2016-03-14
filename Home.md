@@ -2,6 +2,11 @@ Descriptions for academic and personal projects completed from 2013 - present. (
 ***
 # Personal
 
+Coder Byte: http://www.coderbyte.com/profile/bruntime
+Type: Coding Challenges
+* Language(s)/Framework(s): Python
+Description: Completed over 20+ exercises
+
 _**Web:**_
 
 Pet Records Site (2016)
