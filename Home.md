@@ -1,6 +1,6 @@
 Descriptions for academic and personal projects completed from 2013 - present. 
 * (Projects located at https://github.com/bruntime/Portfolio)
-* Top Skills: C#, Python, JavaScript
+* **Top Skills:** C#, Python, JavaScript
 ***
 # Personal
 
