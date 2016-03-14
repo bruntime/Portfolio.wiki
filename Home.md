@@ -25,22 +25,16 @@ Pet Records Site (2016)
 
 _**Desktop:**_
 
-Book Wheel (2015)
+Book Wheel v 1.0 (2015)
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
-* Description: List of books is added, one is randomly selected
-* Team: N/A
-
-Earning Calculator (2015)
-* Type: Desktop Application
-* Language(s)/Framework(s): Visual Basic
-* Description: Calculates minimum per hour rate to achieve earning goal
+* Description: User can add a list of books and one is randomly selected.
 * Team: N/A
 
 Simple Budget Calculator (2015)
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
-* Description: Calculates budget. If within budget, application color is green. If over budget, application turns red and outputs an alert.
+* Description: http://bruntime.blogspot.com/2016/03/desktop-application-budget-calculator.html
 * Team: N/A
 
 Simple Browser (2015)
