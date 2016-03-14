@@ -13,8 +13,6 @@ Coder Byte: http://www.coderbyte.com/profile/bruntime
 * Language(s)/Framework(s): Python
 * Description: Completed over 20+ exercises
 
-![CoderByte](http://bruntime.blogspot.com/2015/12/year-end-overview-accomplishments-of.html)
-
 _**Web:**_
 
 Pet Records Site (2016)
@@ -22,6 +20,8 @@ Pet Records Site (2016)
 * Language(s)/Framework(s): HTML, CSS, JavaScript, Bootstrap, Firebase
 * Description: Web application created to add pet information (name, species, picture) using AJAX calls to Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap elements including carousel, modal (for updating and deleting records), and buttons. "Mostly fluid" responsive web design applied. (more details can be found at: http://bruntime.blogspot.com/2016/02/some-pet-records-code-explained.html)
 * Team: N/A
+
+![Pet Records Homepage](https://1.bp.blogspot.com/-OZ4zxF33NVs/Vs-dt7sLa6I/AAAAAAAAAIA/TwWDV9VI66k/s1600/2016-02-25%2B19_25_08-Pet%2BDatabase.png)
 
 **Applications:**
 
