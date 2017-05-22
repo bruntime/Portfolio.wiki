@@ -23,7 +23,7 @@ _**Web:**_
 Pet Records Site (2016)
 * Type: Web Application
 * Language(s)/Framework(s): HTML, CSS, JavaScript, Bootstrap, Firebase
-* Description: Web application created to add pet information (name, species, picture) using AJAX calls to Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap elements including carousel, modal (for updating and deleting records), and buttons. "Mostly fluid" responsive web design applied. (more details can be found at: http://bruntime.blogspot.com/2016/02/some-pet-records-code-explained.html)
+* Description: Web application created to add pet information (name, species, picture) using AJAX calls to Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap elements including carousel, modal (for updating and deleting records), and buttons. "Mostly fluid" responsive web design applied. (more details can be found at: http://bruntime.blogspot.com/2016/02/pet-records-section-code-explained.html?view=sidebar)
 * Team: N/A
 
 **Applications:**
@@ -41,7 +41,7 @@ Book Wheel v 1.0 (2015)
 Simple Budget Calculator (2015)
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
-* Description: http://bruntime.blogspot.com/2016/03/desktop-application-budget-calculator.html
+* Description: http://bruntime.blogspot.com/2016/03/budget-calculator-in-vb.html?view=sidebar
 * Team: N/A
 
 Simple Browser (2015)
