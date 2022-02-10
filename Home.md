@@ -1,5 +1,4 @@
-Descriptions for academic and personal projects completed from 2013 - present. 
-* (Projects located at https://github.com/bruntime/Portfolio)
+Descriptions for [academic and personal projects](https://github.com/bruntime/Portfolio) completed from 2013 - present. 
 * **Top Skills:** Python, C#, JavaScript
 
 ***
@@ -7,12 +6,12 @@ Descriptions for academic and personal projects completed from 2013 - present.
 
 ![Coder Byte Challenges](https://2.bp.blogspot.com/-8pHU1oNmGiA/VuZWsHoaE1I/AAAAAAAAALY/xwo-dTW-nx8yq4UJSpgQsMgZ0sCvFhikA/s320/2016-03-14%2B02_12_11-Coderbyte.png)
 
-Coder Byte: http://www.coderbyte.com/profile/bruntime
+[Coder Byte](http://www.coderbyte.com/profile/bruntime):
 * Type: Coding Challenges
 * Language(s)/Framework(s): Python
 * Description: Completed over 20+ exercises
 
-Blog:  http://bruntime.blogspot.com
+[Blog](http://bruntime.blogspot.com):
 
 _**Web:**_
 
@@ -23,7 +22,7 @@ _**Web:**_
 Pet Records Site (2016)
 * Type: Web Application
 * Language(s)/Framework(s): HTML, CSS, JavaScript, Bootstrap, Firebase
-* Description: Web application created to add pet information (name, species, picture) using AJAX calls to Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap elements including carousel, modal (for updating and deleting records), and buttons. "Mostly fluid" responsive web design applied. (more details can be found at: http://bruntime.blogspot.com/2016/02/pet-records-section-code-explained.html?view=sidebar)
+* Description: Web application created to add pet information (name, species, picture) using AJAX calls to Firebase (JSON database). CRUD (create, read, update, delete) functionality written using JavaScript. Bootstrap elements including carousel, modal (for updating and deleting records), and buttons. "Mostly fluid" responsive web design applied. (more details can be found [here](http://bruntime.blogspot.com/2016/02/pet-records-section-code-explained.html))
 * Team: N/A
 
 **Applications:**
@@ -41,7 +40,7 @@ Book Wheel v 1.0 (2015)
 Simple Budget Calculator (2015)
 * Type: Desktop Application
 * Language(s)/Framework(s): Visual Basic
-* Description: http://bruntime.blogspot.com/2016/03/budget-calculator-in-vb.html?view=sidebar
+* Description: [Budget Calculator in VB](http://bruntime.blogspot.com/2016/03/budget-calculator-in-vb.html)
 * Team: N/A
 
 Simple Browser (2015)
@@ -52,10 +51,10 @@ Simple Browser (2015)
 
 **Games:**
 
-Znation (2015)
+Z-Nation (2015)
 * Type: Text-based
 * Language(s)/Framework(s): Python
-* Description: Text-based game based on the television show Znation
+* Description: Text-based game based on the television show Z-Nation
 * Team: N/A
 
 # Academic:
@@ -70,7 +69,7 @@ College Apartment Rental (2015)
 Library Lending Database (2014)
 * Type: Database
 * Language(s)/Framework(s): SQL
-* Description: Designed and implemented a sample database for a library (https://youtu.be/HFA7naPXytk)
+* Description: Designed and implemented a sample database for a library ([video](https://youtu.be/HFA7naPXytk) - no longer available)
 * Team: N/A 
 
 Linux Machines and Windows Active Directory (2013)
